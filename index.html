@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#143c3b">
+  <meta name="description" content="Uma pequena aventura sobre grandes sonhos. Quatro capítulos, quatro surpresas e um presente feito para Michelle.">
+  <title>Michelle · Seus próximos capítulos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23143c3b'/%3E%3Ctext x='20' y='29' font-size='29' text-anchor='middle'%3E✦%3C/text%3E%3C/svg%3E">
+  <style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap');
+:root{--ink:#173d3c;--green:#1e5b51;--paper:#f7faf3;--mint:#d6eadb;--yellow:#f3ca65;--lilac:#d8caf3;--muted:#56706a;--line:#cbd8cf;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}button:disabled{cursor:default}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #bc7d2d;outline-offset:5px}button{touch-action:manipulation}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500}h1{font-size:clamp(3rem,5.6vw,5.6rem);line-height:1.02;letter-spacing:-.055em}h2{font-size:clamp(2.2rem,4.5vw,3.7rem);letter-spacing:-.04em;line-height:1.08}p{line-height:1.65}.app-shell{min-height:100svh;max-width:1600px;margin:auto;display:flex;flex-direction:column;padding:0 4.5vw}.topbar{height:100px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line)}.brand{border:0;background:none;display:flex;align-items:center;text-align:left;gap:10px;font-size:14px;line-height:1.15;letter-spacing:.08em;font-weight:700;padding:0}.brand-star{font-size:38px;font-weight:400}.chapter-count{font-size:12px;letter-spacing:.15em;font-weight:600}.icon-button{display:flex;align-items:center;gap:8px;background:none;border:1px solid var(--line);border-radius:30px;padding:9px 14px;font-size:22px}.sound-label{font-size:12px}main{flex:1;display:flex;flex-direction:column;justify-content:center;outline:none}footer{min-height:65px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px;color:var(--muted)}footer>span:last-child{letter-spacing:.08em}.little-star{font-size:20px;margin-left:12px}.home{display:grid;grid-template-columns:.9fr 1.1fr;gap:3vw;align-items:center;padding:42px 0;min-height:640px}.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.15em;font-weight:700;margin-bottom:22px}.eyebrow::before{content:'';width:25px;height:1px;background:currentColor}.hero-name{display:block;font-size:clamp(1.7rem,3vw,2.6rem);letter-spacing:-.035em;margin-bottom:13px}.home h1 em{font-style:normal;color:#368273;position:relative}.home .intro{max-width:400px;margin:24px 0 27px;font-size:17px;color:var(--muted)}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;border:1px solid var(--green);background:var(--green);color:white;border-radius:12px;padding:14px 24px;font-weight:600;transition:transform .18s,background .18s}.button:hover:not(:disabled){background:#16483f;transform:translateY(-2px)}.button.secondary{color:var(--ink);background:transparent;border-color:var(--line)}.button.secondary:hover{background:#e9f0e6}.button.light{background:var(--paper);color:var(--ink);border-color:var(--paper)}.button:disabled{opacity:.45}.start-hint{font-size:12px;margin-top:15px;color:var(--muted)}.hero-art{position:relative;aspect-ratio:1.06;min-width:0}.hero-art>svg{width:100%;height:100%;filter:drop-shadow(0 20px 20px #315b3b0d)}.art-label{position:absolute;left:8%;bottom:7%;transform:rotate(-5deg);background:var(--paper);border:1px solid var(--line);padding:12px 16px;font-family:var(--serif);font-size:18px;border-radius:3px;box-shadow:2px 4px 0 #173d3c10}.bubble{animation:bob 4s ease-in-out infinite}.bubble2{animation:bob 5s ease-in-out -2s infinite}.map-layout{display:grid;grid-template-columns:.68fr 1.32fr;gap:4vw;align-items:center;padding:25px 0}.map-copy p{margin-top:20px;color:var(--muted);max-width:350px}.progress-dots{display:flex;gap:7px;margin:28px 0}.progress-dots span{height:5px;width:46px;background:#d9e1d7;border-radius:10px}.progress-dots span.done{background:var(--green)}.map-board{border-radius:28px;position:relative;overflow:hidden;background:#e0eee2;aspect-ratio:1.1}.map-board .landscape{width:100%;height:100%;position:absolute;inset:0}.map-node{position:absolute;display:flex;align-items:center;gap:10px;text-align:left;border:1px solid #ffffffbf;border-radius:16px;padding:13px 16px;background:var(--paper);box-shadow:0 7px 0 #173d3c0f;min-width:195px;transform:translate(-50%,-50%);transition:box-shadow .2s,filter .2s}.map-node:hover:not(:disabled){box-shadow:0 7px 0 #173d3c26}.map-node:disabled{filter:saturate(.4);opacity:.68}.map-node .node-icon{height:40px;width:40px;background:var(--yellow);border-radius:12px;display:grid;place-items:center;font-size:24px}.map-node:nth-of-type(2) .node-icon{background:#c7dce6}.map-node:nth-of-type(3) .node-icon{background:var(--lilac)}.map-node:nth-of-type(4) .node-icon{background:#cce5c9}.node-copy{font-weight:600;font-size:14px}.node-copy small{display:block;font-size:11px;letter-spacing:.09em;color:var(--muted);margin-top:4px}.map-michelle{position:absolute;width:100px;height:140px;left:40%;top:39%;pointer-events:none}.map-note{margin-top:20px;font-size:12px;color:var(--muted)}.chapter-screen{width:100%;max-width:1100px;margin:0 auto;padding:26px 0}.game-heading{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:20px}.game-heading h2{font-size:32px;letter-spacing:-.035em}.game-heading .eyebrow{margin:0 0 8px;font-size:11px}.text-button{border:0;background:none;padding:10px 0;font-size:14px;text-decoration:underline;text-underline-offset:4px}.stage{position:relative;border-radius:24px;overflow:hidden;min-height:390px;background:#dcece2;border:1px solid #c4dbcf}.stage-header{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:18px 25px;position:relative;z-index:2}.pill{background:#fff9;backdrop-filter:blur(5px);border-radius:30px;padding:8px 14px;font-size:14px;font-weight:600}.instructions{color:var(--muted);font-size:14px;margin-top:14px;display:flex;justify-content:space-between;gap:20px;align-items:center}.game-intro{min-height:400px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:28px 50px;gap:35px}.game-intro h3{font-size:38px;line-height:1.12;margin-bottom:15px}.game-intro p{margin-bottom:22px;max-width:400px}.intro-character{height:300px;text-align:center}.intro-character svg{height:100%;max-width:100%}.gift-preview{display:inline-flex;background:#fff8;border-radius:30px;padding:6px 12px;font-size:12px;margin-bottom:15px}.drive-area{height:350px;position:relative;display:flex;justify-content:center;overflow:hidden;background:repeating-linear-gradient(0deg,transparent 0 70px,#b7d6bc88 71px 73px),#c6dfc7}.road{position:relative;width:min(100%,340px);height:100%;background:#58716e;border-left:9px solid #f2df9d;border-right:9px solid #f2df9d;overflow:hidden}.road::before,.road::after{content:'';position:absolute;width:3px;top:-80px;bottom:-80px;background:repeating-linear-gradient(0deg,#dbe4d6 0 35px,transparent 35px 70px);animation:roadmove .8s linear infinite}.road::before{left:33.333%}.road::after{left:66.666%}.drive-player{position:absolute;width:64px;height:95px;bottom:17px;left:50%;transform:translateX(-50%);z-index:3;transition:left .15s}.drive-player svg{width:100%;height:100%}.road-item{position:absolute;top:-50px;width:42px;height:44px;display:grid;place-items:center;font-size:30px;transform:translateX(-50%);z-index:2}.drive-side{position:absolute;bottom:12px;right:calc(50% + 185px);width:100px}.drive-side svg{width:100%}.drive-controls{display:flex;justify-content:center;gap:15px;padding:14px;background:#cfdfcf}.drive-controls button{width:90px;height:48px;border:1px solid #9ab5a7;border-radius:12px;background:var(--paper);font-size:22px}.hit{animation:shake .3s}.memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;max-width:630px;margin:5px auto 25px;padding:0 20px}.memory-card{aspect-ratio:1.12;border:1px solid #aac5b8;border-radius:14px;background:var(--green);color:#f3d582;font-family:var(--serif);font-size:38px;transition:transform .2s,background .2s}.memory-card.open,.memory-card.matched{background:#fbfcf6;font-size:40px;transform:rotateY(0)}.memory-card.matched{background:#c3dfbd;border-color:#7eaa79}.lab{background:#e9e0f3}.lab-workspace{text-align:center;padding:0 24px 25px}.lab-message{min-height:55px;font-family:var(--serif);font-size:27px;margin-bottom:12px}.ingredients{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:600px;margin:18px auto}.ingredient{border:1px solid #c6b3d8;background:#fffbff;border-radius:16px;padding:14px 6px;font-size:14px;transition:transform .15s,background .15s}.ingredient span{display:block;font-size:38px;margin-bottom:8px}.ingredient.active{background:var(--yellow);transform:translateY(-8px);box-shadow:0 4px 0 #b9973d}.recipe-slots{display:flex;justify-content:center;gap:12px;margin:15px 0}.recipe-slot{height:52px;width:52px;border:1px dashed #a08cb5;border-radius:12px;display:grid;place-items:center;font-size:28px;background:#fff5}.lab-bench{display:flex;justify-content:center;align-items:end;height:75px;gap:25px;border-bottom:7px solid #aa8bba;max-width:600px;margin:auto}.lab-bench svg{height:100px}.lab-bench .beaker{font-size:45px}.garden{background:#dce8d7}.prayer-content{display:grid;grid-template-columns:.7fr 1.3fr;gap:25px;align-items:center;max-width:800px;margin:auto;padding:0 30px 30px}.prayer-art svg{width:100%;max-height:290px}.prayer-copy h3{font-size:31px;margin-bottom:12px}.prayer-words{display:flex;flex-wrap:wrap;gap:9px;margin:19px 0}.prayer-word{border:1px solid #b3c9ab;background:var(--paper);border-radius:30px;padding:10px 16px;transition:background .2s,transform .2s}.prayer-word.collected{background:#b9d7b3;border-color:#8fb486;transform:scale(.96)}.prayer-copy textarea{width:100%;height:85px;border:1px solid #b1c8a9;border-radius:12px;padding:12px;resize:vertical;background:#f7faf3;color:var(--ink);font-size:16px}.privacy-note{font-size:12px;color:var(--muted);margin:8px 0 18px}.reward{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:5vw;max-width:1050px;width:100%;margin:auto;padding:35px 0}.reward-visual{position:relative;border-radius:50% 50% 45% 45%;background:#e3eddd;aspect-ratio:1;display:grid;place-items:center}.reward-visual svg{width:65%;height:85%}.reward-gift{position:absolute;right:10%;bottom:13%;font-size:85px;filter:drop-shadow(0 7px 0 #173d3c12)}.reward-copy h2{margin:10px 0 18px}.reward-copy>p{color:var(--muted);max-width:440px}.gift-unlock{margin:24px 0;background:#f2e2ad;border:1px solid #d8c283;border-radius:16px;padding:18px 20px}.gift-unlock strong{font-family:var(--serif);font-size:25px;font-weight:500;display:block}.gift-unlock p{font-size:14px;color:#6d613d;margin-top:6px}.final{text-align:center;padding:30px 0 40px;max-width:780px;margin:auto}.final h2{font-size:clamp(2.4rem,5vw,4.4rem)}.final>p{max-width:600px;margin:20px auto;color:var(--muted)}.final-art{height:170px;display:flex;align-items:center;justify-content:center;gap:25px}.final-art svg{height:100%;width:130px}.final-art>span{font-size:40px}.keepsakes{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:25px 0}.keepsakes span{background:#e5edde;padding:10px 14px;border-radius:30px;font-size:14px}.signature{font-family:var(--serif);font-size:21px;margin-top:25px}.help{font-size:12px;color:var(--muted);background:none;border:0;padding:6px;text-decoration:underline;text-underline-offset:4px}.restart{font-size:12px;color:var(--muted);margin-top:20px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.confetti{position:fixed;top:-15px;width:10px;height:15px;pointer-events:none;z-index:20;animation:fall 2.8s ease-in forwards}.fade-in{animation:appear .4s ease-out}.notice{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);max-width:90%;background:var(--ink);color:white;padding:12px 20px;border-radius:14px;z-index:30;font-size:14px;text-align:center}.reset-confirm{background:#f3e4d5;border-radius:14px;padding:16px;margin:20px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px}
+.scripture-card{margin:22px 0;padding:18px 20px;background:#eaf1e4;border-left:3px solid #82a28a;border-radius:0 15px 15px 0;text-align:left}.scripture-label{color:#50745d;font-size:11px;font-weight:700;letter-spacing:.12em;margin-bottom:11px}.scripture-card blockquote{margin:0}.scripture-card blockquote p{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink)}.scripture-card cite{display:block;font-style:normal;margin-top:10px;font-size:14px}.scripture-card cite a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.translation{font-size:11px;letter-spacing:.06em;margin-left:9px;color:var(--muted)}.scripture-card .scripture-reflection{font-size:14px;line-height:1.6;color:var(--muted);margin-top:13px;padding-top:12px;border-top:1px solid #cbdac5}.scripture-closing{max-width:630px;margin:28px auto}.scripture-closing blockquote p{font-size:22px}
+@media(max-width:620px){.scripture-card{padding:16px 17px;margin:19px 0}.scripture-card blockquote p{font-size:19px}.scripture-label{font-size:10px;letter-spacing:.1em}.scripture-closing{margin:24px 0}}
+@keyframes bob{50%{transform:translateY(-7px)}}@keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}@keyframes fall{to{transform:translate(var(--drift),105vh) rotate(700deg);opacity:.3}}@keyframes roadmove{to{transform:translateY(70px)}}@keyframes shake{25%,75%{margin-left:-6px}50%{margin-left:6px}}
+@media(min-width:1600px){.app-shell{padding:0 70px}}@media(max-width:900px){.home{gap:0;min-height:550px}.home h1{font-size:4rem}.chapter-count{display:none}.map-layout{grid-template-columns:.65fr 1.35fr;gap:20px}.map-node{min-width:160px;padding:10px}.node-copy{font-size:12px}.map-node .node-icon{width:32px;height:32px;font-size:21px}.map-copy h2{font-size:2.7rem}.drive-side{display:none}}
+@media(max-width:620px){.app-shell{padding:0 21px}.topbar{height:76px}.brand{font-size:11px}.brand-star{font-size:31px}.icon-button{padding:8px 11px}.sound-label{display:none}.home{display:flex;flex-direction:column;padding:24px 0;align-items:stretch;gap:18px;min-height:0}.home-copy{order:2}.hero-art{order:1;height:255px;aspect-ratio:auto}.art-label{font-size:14px;left:10%;bottom:5%;padding:8px 12px}.home h1{font-size:3.25rem;line-height:1.02}.hero-name{font-size:1.45rem;margin-bottom:7px}.home .eyebrow{margin-bottom:12px}.home .intro{margin:15px 0 20px;font-size:16px}.home .button{width:100%}.start-hint{text-align:center}.map-layout{display:flex;flex-direction:column;align-items:stretch;padding:25px 0}.map-copy h2{font-size:2.35rem}.map-copy p{font-size:14px;margin-top:12px;max-width:100%}.progress-dots{margin:16px 0 0}.map-board{aspect-ratio:.87}.map-node{min-width:155px;padding:10px;gap:7px}.map-node .node-icon{width:30px;height:32px}.node-copy small{font-size:10px}.map-michelle{width:75px;height:115px;left:39%;top:39%}.map-note{margin-top:0}.game-heading{margin-bottom:15px;align-items:end;gap:8px}.game-heading h2{font-size:26px}.game-heading .eyebrow{font-size:10px}.game-heading .text-button{font-size:12px;white-space:nowrap}.chapter-screen{padding:22px 0}.game-intro{display:flex;flex-direction:column;gap:10px;padding:20px 23px 27px;text-align:center;min-height:0}.intro-character{height:170px;order:-1}.game-intro h3{font-size:29px}.game-intro p{font-size:14px;margin-bottom:18px}.game-intro .button{width:100%}.stage{border-radius:19px;min-height:0}.stage-header{padding:14px 14px;gap:7px}.pill{font-size:12px;padding:8px 10px}.instructions{font-size:12px;align-items:start;gap:8px}.instructions .help{font-size:11px;max-width:125px;flex-shrink:0}.drive-area{height:320px}.drive-controls{padding:11px}.memory-grid{gap:9px;padding:0 12px;margin-top:9px}.memory-card{font-size:29px;aspect-ratio:.8}.memory-card.open,.memory-card.matched{font-size:28px}.lab-workspace{padding:0 12px 20px}.lab-message{font-size:23px;min-height:60px}.ingredients{gap:7px}.ingredient{font-size:11px;padding:13px 2px}.ingredient span{font-size:29px}.lab-bench{height:65px}.lab-bench svg{height:90px}.prayer-content{display:flex;flex-direction:column;gap:3px;padding:0 20px 24px}.prayer-art{height:130px}.prayer-art svg{height:130px;width:150px}.prayer-copy h3{font-size:28px}.prayer-copy p{font-size:14px}.prayer-words{gap:7px;margin:15px 0}.prayer-word{padding:9px 12px;font-size:13px}.reward{display:flex;flex-direction:column;padding:25px 0;gap:23px}.reward-visual{width:235px;align-self:center}.reward-gift{font-size:65px}.reward-copy h2{font-size:2.5rem}.reward-copy>p{font-size:15px}.reward-copy .eyebrow{margin-bottom:5px}.gift-unlock{margin:20px 0}.gift-unlock strong{font-size:23px}.reward-copy>.button{width:100%}.final{padding:20px 0 30px}.final .eyebrow{font-size:10px;margin-bottom:14px}.final-art{height:155px;gap:9px}.final-art>span{font-size:30px}.final>p{font-size:15px}.keepsakes{gap:7px}.keepsakes span{font-size:12px;padding:8px 10px}footer{font-size:10px;min-height:65px;gap:12px}footer>span:last-child{font-size:9px}.little-star{margin-left:4px;font-size:16px}.reward-copy h2{overflow-wrap:break-word}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.confetti{display:none}}
+</style>
+  <script>/* Original vector artwork. Michelle: straight dark blonde hair to mid-back, glasses. */
+window.Art = (() => {
+  const person = (outfit = 'casual') => `<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Michelle, de óculos e cabelo loiro escuro, liso e comprido até a metade das costas">
+    <ellipse cx="121" cy="326" rx="57" ry="8" fill="#173d3c" opacity=".12"/>
+    <path d="M73 87C68 25 171 23 171 88L169 198Q165 211 147 213L122 216L98 213Q80 211 75 198Z" fill="#927344" stroke="#6c573a" stroke-width="3"/>
+    <path d="M80 98L81 199M163 98L164 199M86 170L87 205M157 167L157 205" fill="none" stroke="#b79a62" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M102 217Q122 225 143 217L150 236L144 305Q135 311 125 306L122 253L117 306Q107 311 98 306L95 236Z" fill="#486c80" stroke="#2d505e" stroke-width="2.5"/>
+    <path d="M98 303L93 316Q90 323 103 324L116 323L117 305M125 306L125 321L149 323Q158 321 151 313L144 303" fill="#f6f4df" stroke="#37534b" stroke-width="2.5"/>
+    <path d="M108 142Q98 143 92 153L80 199Q78 208 85 212Q92 215 96 206L103 182Q105 202 102 218Q121 229 143 218Q138 201 143 181L155 204Q159 214 166 210Q173 207 169 198L155 154Q149 144 136 142Z" fill="${outfit==='lab'?'#f5f5e9':'#72a18b'}" stroke="#345d50" stroke-width="2.5"/>
+    <path d="M110 142L122 163L135 142L133 221L110 221Z" fill="#fcf8e5"/>
+    <path d="M109 144L103 161L112 174L108 218M135 144L141 160L132 174L138 218" fill="none" stroke="${outfit==='lab'?'#c7d4c9':'#477866'}" stroke-width="2"/>
+    <path d="M104 209Q121 214 140 209" fill="none" stroke="${outfit==='lab'?'#c7d4c9':'#477866'}" stroke-width="2"/>
+    <path d="M107 130L108 146Q122 158 136 145L136 128" fill="#edbb91" stroke="#9c7055" stroke-width="2.5"/>
+    <ellipse cx="78" cy="100" rx="8" ry="13" fill="#edbb91"/><ellipse cx="165" cy="100" rx="8" ry="13" fill="#edbb91"/>
+    <path d="M79 78Q80 45 123 48Q163 49 165 80L160 117Q152 141 123 145Q94 142 83 120Z" fill="#f3c69e" stroke="#97704f" stroke-width="2.5"/>
+    <path d="M76 92Q66 58 89 43Q119 23 149 45Q177 52 168 102L156 91L153 65Q130 79 98 70L87 97Z" fill="#a28650" stroke="#6c573a" stroke-width="3"/>
+    <path d="M91 54Q119 39 144 55M91 63Q110 53 123 57" fill="none" stroke="#c2a86b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M84 76L79 150Q79 171 89 185L92 91M159 81L164 154Q163 176 155 187L153 101" fill="#a28650" stroke="#80663f" stroke-width="2.5"/>
+    <path d="M94 90Q101 86 109 90M135 90Q142 86 149 90" fill="none" stroke="#7c5f3e" stroke-width="2.5" stroke-linecap="round"/>
+    <g fill="none" stroke="#314c47" stroke-width="3.5"><rect x="86" y="93" width="31" height="24" rx="10"/><rect x="128" y="93" width="31" height="24" rx="10"/><path d="M117 101Q123 97 128 101M78 98L86 100M159 100L166 97"/></g>
+    <circle cx="103" cy="104" r="3" fill="#3b4035"/><circle cx="141" cy="104" r="3" fill="#3b4035"/>
+    <path d="M121 108L118 117L124 118M110 127Q122 137 135 126" fill="none" stroke="#9c6650" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="96" cy="121" rx="7" ry="3" fill="#dd907d" opacity=".45"/><ellipse cx="149" cy="121" rx="7" ry="3" fill="#dd907d" opacity=".45"/>
+    <path d="M80 199Q72 207 79 214Q86 219 93 209M156 203Q160 215 168 210Q174 205 167 198" fill="#f3c69e" stroke="#97704f" stroke-width="2"/>
+    ${outfit==='lab'?'<rect x="133" y="177" width="11" height="16" rx="2" fill="#dde8df" stroke="#80a291"/><path d="M138 171V183" stroke="#5c9291" stroke-width="2.5"/>':''}
+  </svg>`;
+  const car = () => `<svg viewBox="0 0 90 130" xmlns="http://www.w3.org/2000/svg" aria-label="Carrinho amarelo"><ellipse cx="45" cy="115" rx="34" ry="7" fill="#173d3c33"/><rect x="10" y="29" width="14" height="25" rx="5" fill="#263d3a"/><rect x="66" y="29" width="14" height="25" rx="5" fill="#263d3a"/><rect x="10" y="83" width="14" height="25" rx="5" fill="#263d3a"/><rect x="66" y="83" width="14" height="25" rx="5" fill="#263d3a"/><rect x="18" y="8" width="54" height="111" rx="20" fill="#f3ca65" stroke="#a97931" stroke-width="3"/><path d="M25 42L29 28Q45 23 61 28L65 42Z" fill="#cbe4df" stroke="#587a74" stroke-width="2"/><rect x="26" y="51" width="38" height="37" rx="9" fill="#f9df94"/><path d="M27 94L63 94L60 104L30 104Z" fill="#83ada4"/><rect x="24" y="15" width="9" height="6" rx="3" fill="#fff5c8"/><rect x="57" y="15" width="9" height="6" rx="3" fill="#fff5c8"/></svg>`;
+  const tree = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 4V-49" stroke="#7d7c4d" stroke-width="8" stroke-linecap="round"/><path d="M0-8L-15-29M0-20L13-43" stroke="#7d7c4d" stroke-width="5"/><ellipse cx="0" cy="-58" rx="29" ry="38" fill="#85ae84"/><ellipse cx="-12" cy="-69" rx="22" ry="26" fill="#abc898"/></g>`;
+  const house = `<g><path d="M-49 9L0-30L49 9" fill="#b97960" stroke="#795947" stroke-width="3"/><path d="M-39 4V65H39V4" fill="#f7edce" stroke="#8f9273" stroke-width="2.5"/><rect x="-10" y="28" width="22" height="37" rx="10" fill="#7ea491"/><rect x="-30" y="18" width="15" height="17" rx="3" fill="#bed9dd" stroke="#8caa9a" stroke-width="2"/><rect x="19" y="18" width="14" height="17" rx="3" fill="#bed9dd" stroke="#8caa9a" stroke-width="2"/></g>`;
+  const plane = `<g fill="#f9fcf2" stroke="#638a81" stroke-width="2.5" stroke-linejoin="round"><path d="M-53 1L-13-7L1-42L10-43L13-8L47-1Q58 4 47 9L13 13L11 35L2 35L-10 15L-43 20L-39 9Z"/></g>`;
+  const lab = `<g><path d="M-46 18L0-9L46 18V68H-46Z" fill="#d9cae7" stroke="#8f81a5" stroke-width="3"/><path d="M-53 18L0-16L53 18" fill="#91aaa7" stroke="#5f8680" stroke-width="3"/><rect x="-8" y="38" width="17" height="30" rx="3" fill="#789c91"/><path d="M-34 31H-20V45H-34ZM20 31H34V45H20Z" fill="#edf3e8" stroke="#8f81a5" stroke-width="2"/><path d="M-5 2H5M0-3V7" stroke="#fbfff2" stroke-width="3" stroke-linecap="round"/></g>`;
+  const hero = () => `<svg viewBox="0 0 640 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Michelle em um mundo ilustrado com uma estrada, um avião, um laboratório e uma casa tranquila">
+    <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dcece3"/><stop offset="1" stop-color="#d9e7cc"/></linearGradient></defs>
+    <path d="M72 99Q134 12 289 31Q477 1 560 109Q647 211 584 337Q620 479 495 537Q309 600 143 538Q22 481 49 338Q-4 198 72 99Z" fill="url(#sky)"/>
+    <path d="M57 354Q154 268 294 329Q400 372 598 283V388Q480 523 288 530Q110 525 55 425Z" fill="#b7d0aa"/>
+    <path d="M49 411Q161 320 297 399Q436 449 579 348L557 465Q385 578 165 518Z" fill="#a5c397"/>
+    <path d="M88 454Q151 392 207 416Q316 463 345 364Q378 269 483 281Q547 284 551 232" fill="none" stroke="#ecd8a5" stroke-width="31" stroke-linecap="round"/>
+    <path d="M87 453Q151 392 207 416Q316 463 345 364Q378 269 483 281Q547 284 551 232" fill="none" stroke="#faf2d5" stroke-width="2.5" stroke-dasharray="6 9"/>
+    <g fill="#f9fcf4" opacity=".85"><path d="M94 139Q79 113 100 103Q119 75 142 103Q169 96 175 121Q187 142 163 144H100Z"/><path d="M369 107Q355 89 372 79Q391 59 408 82Q432 79 434 101Q439 113 416 114H378Z"/></g>
+    <g class="bubble" transform="translate(454 155) rotate(-17)">${plane}</g>
+    <g transform="translate(153 242)">${lab}</g>
+    <g transform="translate(465 360)">${house}</g>
+    ${tree(83,335,.8)}${tree(522,465,.75)}${tree(572,347,.6)}${tree(196,164,.55)}${tree(399,464,.5)}
+    <g transform="translate(90 379) rotate(-23) scale(.56)">${car().replace('<svg ','<svg x="-45" y="-65" width="90" height="130" ')}</g>
+    <g transform="translate(209 168)">${person().replace('<svg ','<svg width="205" height="320" ')}</g>
+    <g class="bubble2"><circle cx="100" cy="190" r="26" fill="#fbf8e8" stroke="#cbd6bd"/><text x="100" y="199" text-anchor="middle" font-size="27">✦</text></g>
+    <g fill="#e4b74c"><path d="M346 55L351 69L365 74L351 79L346 93L341 79L327 74L341 69Z"/><path d="M559 170L562 180L572 183L562 186L559 196L556 186L546 183L556 180Z"/><circle cx="220" cy="101" r="4"/><circle cx="405" cy="205" r="4"/><circle cx="80" cy="267" r="3"/></g>
+    <g fill="#f5e8ad"><ellipse cx="194" cy="477" rx="4" ry="7" transform="rotate(25 194 477)"/><ellipse cx="352" cy="493" rx="4" ry="7"/><ellipse cx="385" cy="332" rx="4" ry="7"/></g>
+    <path d="M199 488V476M357 506V494M389 345V333" stroke="#668d67" stroke-width="2"/>
+  </svg>`;
+  const landscape = () => `<svg class="landscape" viewBox="0 0 600 550" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M0 125Q150 35 280 151T600 105V550H0Z" fill="#d2e3cd"/><path d="M0 390Q127 320 260 416T600 365V550H0Z" fill="#bfd6b5"/><path d="M160 107Q490 37 441 216Q413 287 164 340Q70 385 166 425Q301 502 451 428" fill="none" stroke="#eedbb0" stroke-width="32" stroke-linecap="round"/><path d="M160 107Q490 37 441 216Q413 287 164 340Q70 385 166 425Q301 502 451 428" fill="none" stroke="#fff8df" stroke-width="2" stroke-dasharray="6 9"/>${tree(76,249,.8)}${tree(525,348,.7)}${tree(320,509,.6)}${tree(343,78,.4)}<g fill="#fff6d5"><circle cx="243" cy="212" r="4"/><circle cx="276" cy="384" r="3"/><circle cx="479" cy="82" r="4"/><circle cx="97" cy="472" r="3"/></g></svg>`;
+  const prayer = () => `<svg viewBox="0 0 240 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Uma caixinha de oração em um jardim"><ellipse cx="123" cy="249" rx="100" ry="13" fill="#b1c6a2"/>${tree(47,234,.7)}<path d="M66 157L129 134L204 161L137 184Z" fill="#e2b777" stroke="#a47e4e" stroke-width="3"/><path d="M66 157V218L137 245L204 218V161L137 184Z" fill="#c89c61" stroke="#a47e4e" stroke-width="3"/><path d="M137 184V245" stroke="#a47e4e" stroke-width="3"/><path d="M93 120L145 102L169 159L116 176Z" fill="#faf7e8" stroke="#b8c5ac" stroke-width="2"/><path d="M111 129L144 119M116 140L150 130M120 150L146 141" stroke="#a9bda2" stroke-width="3" stroke-linecap="round"/><path d="M156 54Q140 33 128 51Q116 31 101 49Q91 67 127 90Q168 69 156 54Z" fill="#bf8b83"/><path d="M194 97L198 110L211 114L198 118L194 131L190 118L177 114L190 110Z" fill="#eac65f"/></svg>`;
+  return {person,car,hero,landscape,prayer};
+})();
+</script>
+  <script>document.addEventListener("DOMContentLoaded",()=>{
+(() => {
+  'use strict';
+  const root = document.querySelector('#app');
+  const announcer = document.querySelector('#announcer');
+  const storageKey = 'michelle-capitulos-v1';
+  let completed = 0;
+  try { completed = Math.max(0, Math.min(4, Number(JSON.parse(localStorage.getItem(storageKey))?.completed) || 0)); } catch {}
+  let cleanup = () => {};
+  let soundOn = false;
+  let audioContext;
+  let lastScreen = 'home';
+  const chapters = [
+    { title:'Novos caminhos', icon:'🚗', tag:'CORAGEM PARA COMEÇAR', teaser:'Um sonho pode começar com uma pequena chave.', intro:'A estrada é sua.', instruction:'Mude de faixa, pegue 5 chaves e desvie dos cones. Aqui, cada tentativa é um novo começo.', game:'drive', gift:'Chaveiro de carrinho', message:'Que o sonho do seu primeiro carro ganhe forma, um passo de cada vez. Que venham independência, responsabilidade e muitos caminhos bonitos para percorrer.', meaning:'Uma pequena chave para lembrar de um grande sonho.' },
+    { title:'Mundo afora', icon:'✈️', tag:'CURIOSIDADE PARA DESCOBRIR', teaser:'Há lugares e experiências esperando para virar memória.', intro:'Uma mala cheia de sonhos.', instruction:'Encontre os quatro pares de símbolos de viagem. Toque em dois cartões por vez e guarde cada descoberta.', game:'memory', gift:'Passaporte dos sonhos', message:'Que você tenha oportunidades de conhecer novos lugares, viver boas experiências e guardar histórias que mereçam ser contadas. Seu mundo pode ficar cada vez maior.', meaning:'Preencha seu passaporte com os lugares que você sonha conhecer.' },
+    { title:'Ideias que alimentam', icon:'🧪', tag:'DEDICAÇÃO PARA CRESCER', teaser:'Seu conhecimento pode se transformar em algo muito bom.', intro:'Uma pitada de atenção.', instruction:'Observe a ordem dos ingredientes e repita a sequência. São três rodadas para exercitar sua memória de futura engenheira de alimentos.', game:'lab', gift:'Chocolate com mini jaleco', message:'Que a Engenharia de Alimentos te traga descobertas, aprendizado e oportunidades. Que você encontre seu caminho na profissão e veja valor em cada etapa da sua formação.', meaning:'Um lembrete doce de tudo o que você está construindo.' },
+    { title:'Um tempo com Deus', icon:'🌿', tag:'PRESENÇA PARA FLORESCER', teaser:'Entre tantos planos, também existe um lugar para descansar.', intro:'Faça uma pequena pausa.', instruction:'Guarde quatro motivos na caixinha de oração. Depois, se quiser, use o espaço para escrever uma oração sua.', game:'prayer', gift:'Caixinha de oração e plaquinha', message:'Que, em meio aos estudos, planos e conquistas, você encontre tempo para estar com Deus. Que esse cantinho te lembre de conversar com Ele, agradecer e entregar seus sonhos.', meaning:'Separe um cantinho para a caixinha e a plaquinha “Meu momento com Deus”.' }
+  ];
+  const chapterVerses = [
+    {text:'Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas.', reference:'Provérbios 3:6', url:'https://www.bibliaonline.com.br/acf/pv/3/6', reflection:'Michelle, coloque seus passos diante de Deus e procure a direção dele nas decisões de cada dia.'},
+    {text:'O Senhor guardará a tua entrada e a tua saída, desde agora e para sempre.', reference:'Salmos 121:8', url:'https://www.bibliaonline.com.br/acf/sl/121/8', reflection:'Que, em cada ida e volta, você se lembre de buscar o cuidado e a presença de Deus.'},
+    {text:'Porque o Senhor dá a sabedoria; da sua boca é que vem o conhecimento e o entendimento.', reference:'Provérbios 2:6', url:'https://www.bibliaonline.com.br/acf/pv/2/6', reflection:'Peça sabedoria para aprender, persistir e usar seus talentos para fazer o bem.'},
+    {text:'E buscar-me-eis, e me achareis, quando me buscardes com todo o vosso coração.', reference:'Jeremias 29:13', url:'https://www.bibliaonline.com.br/acf/jr/29/13', reflection:'Que seu tempo com Deus seja um encontro sincero, com espaço para ouvir, agradecer e conversar.'}
+  ];
+  const closingVerse = {text:'Tendo por certo isto mesmo, que aquele que em vós começou a boa obra a aperfeiçoará até ao dia de Jesus Cristo;', reference:'Filipenses 1:6', url:'https://www.bibliaonline.com.br/acf/fp/1/6', reflection:'A obra de Deus em você também acontece no coração, na fé e no seu crescimento a cada dia.'};
+  function scriptureCard(verse, closing = false) {
+    return `<aside class="scripture-card${closing?' scripture-closing':''}" aria-label="Versículo para guardar"><div class="scripture-label">✦ UMA PALAVRA PARA GUARDAR</div><blockquote><p>“${verse.text}”</p><cite><a href="${verse.url}" target="_blank" rel="noopener noreferrer">${verse.reference}<span class="translation">ACF</span><span class="sr-only"> — abrir leitura bíblica em outra aba</span></a></cite></blockquote><p class="scripture-reflection">${verse.reflection}</p></aside>`;
+  }
+  const click = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener('click', fn); };
+  function save() { try { localStorage.setItem(storageKey, JSON.stringify({completed})); } catch {} }
+  function announce(text) { announcer.textContent = text; }
+  function tone(type='good') {
+    if (!soundOn) return;
+    try {
+      audioContext ||= new (window.AudioContext || window.webkitAudioContext)();
+      audioContext.resume();
+      const notes = type === 'win' ? [523,659,784] : type === 'good' ? [660,880] : [240];
+      notes.forEach((frequency,i) => {
+        const osc = audioContext.createOscillator(), gain = audioContext.createGain();
+        osc.type='sine'; osc.frequency.value=frequency;
+        gain.gain.setValueAtTime(0,audioContext.currentTime+i*.1);
+        gain.gain.linearRampToValueAtTime(.07,audioContext.currentTime+i*.1+.015);
+        gain.gain.exponentialRampToValueAtTime(.001,audioContext.currentTime+i*.1+.22);
+        osc.connect(gain); gain.connect(audioContext.destination);
+        osc.start(audioContext.currentTime+i*.1); osc.stop(audioContext.currentTime+i*.1+.23);
+      });
+    } catch {}
+  }
+  function render(html, screen='game') {
+    cleanup(); cleanup=()=>{}; lastScreen=screen;
+    root.innerHTML = html;
+    root.firstElementChild?.classList.add('fade-in');
+    document.querySelector('#chapter-count').textContent = screen==='home' ? 'UMA AVENTURA PARA MICHELLE' : `${completed} DE 4 CAPÍTULOS DESCOBERTOS`;
+    root.focus({preventScroll:true});
+    window.scrollTo({top:0,behavior:'instant'});
+  }
+  function confetti() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const colors=['#f3ca65','#72a18b','#c4abdc','#b97960'];
+    for(let i=0;i<36;i++) {
+      const el=document.createElement('i'); el.className='confetti';
+      el.style.cssText=`left:${Math.random()*100}%;background:${colors[i%4]};animation-delay:${Math.random()*.5}s;--drift:${(Math.random()-.5)*220}px;border-radius:${i%3===0?'50%':'2px'}`;
+      document.body.append(el); setTimeout(()=>el.remove(),3500);
+    }
+  }
+  function notice(text) {
+    document.querySelector('.notice')?.remove();
+    const el=document.createElement('div'); el.className='notice'; el.setAttribute('role','status'); el.textContent=text;
+    document.body.append(el); setTimeout(()=>el.remove(),2800);
+  }
+  function home() {
+    render(`<section class="home"><div class="home-copy"><div class="eyebrow">SEUS SONHOS, EM UMA PEQUENA AVENTURA</div><h1><span class="hero-name">Michelle,</span>seus próximos<br><em>capítulos.</em></h1><p class="intro">Uma estrada para percorrer, um mundo para descobrir e sonhos para cultivar. Essa história começa com você.</p><button id="start" class="button"><span>✦</span> ${completed ? 'Continuar minha aventura' : 'Começar minha aventura'}</button><p class="start-hint">4 capítulos · desafios leves · surpresas de verdade</p>${completed?'<button id="restart" class="help restart">Começar de novo</button><div id="reset-area"></div>':''}</div><div class="hero-art">${Art.hero()}<div class="art-label">Grandes sonhos. Pequenos começos.</div></div></section>`, 'home');
+    click('start',map);
+    click('restart',()=>{
+      document.getElementById('reset-area').innerHTML='<div class="reset-confirm"><span>Apagar o progresso desta aventura?</span><button class="text-button" id="confirm-reset">Sim, recomeçar</button><button class="text-button" id="cancel-reset">Cancelar</button></div>';
+      click('confirm-reset',()=>{completed=0;save();map();});
+      click('cancel-reset',()=>document.getElementById('reset-area').replaceChildren());
+    });
+  }
+  function map() {
+    const positions=[[29,20],[72,40],[28,64],[73,82]];
+    render(`<section class="map-layout"><div class="map-copy"><div class="eyebrow">O MAPA DOS SEUS SONHOS</div><h2>Cada passo,<br>uma descoberta.</h2><p>Escolha o próximo capítulo. Ao terminar cada desafio, uma surpresa da sua caixa será revelada.</p><div class="progress-dots" aria-label="${completed} de 4 capítulos concluídos">${chapters.map((_,i)=>`<span class="${i<completed?'done':''}"></span>`).join('')}</div>${completed===4?'<button id="view-ending" class="button" style="margin-top:24px">Rever minha mensagem</button>':''}</div><div class="map-board">${Art.landscape()}<div class="map-michelle">${Art.person()}</div>${chapters.map((c,i)=>`<button id="node-${i}" class="map-node" style="left:${positions[i][0]}%;top:${positions[i][1]}%" ${i>completed?'disabled':''} aria-label="Capítulo ${i+1}: ${c.title}${i<completed?', concluído':i>completed?', bloqueado':''}"><span class="node-icon">${c.icon}</span><span class="node-copy">${c.title}<small>${i<completed?'✓ CONCLUÍDO':i===completed?'TOQUE PARA COMEÇAR':'EM BREVE'}</small></span></button>`).join('')}</div></section><p class="map-note">Dica: deixe os pacotinhos por perto. Você vai abrir um de cada vez.</p>`, 'map');
+    chapters.forEach((_,i)=>click(`node-${i}`,()=>intro(i)));
+    click('view-ending',ending);
+  }
+  function heading(i) {
+    return `<div class="game-heading"><div><div class="eyebrow">CAPÍTULO ${i+1} DE 4</div><h2>${chapters[i].title}</h2></div><button class="text-button" id="back-map">Voltar ao mapa</button></div>`;
+  }
+  function intro(i) {
+    const c=chapters[i];
+    render(`<section class="chapter-screen">${heading(i)}<div class="stage ${i===2?'lab':i===3?'garden':''}"><div class="game-intro"><div><span class="gift-preview">${c.icon} ${c.tag.toLowerCase()}</span><h3>${c.intro}</h3><p>${c.instruction}</p><button id="play" class="button">Vamos lá!</button></div><div class="intro-character">${i===3?Art.prayer():Art.person(i===2?'lab':'casual')}</div></div></div></section>`);
+    click('back-map',map); click('play',()=>({drive,memory,lab,prayer}[c.game])(i));
+  }
+  function gameWrap(i,body,helpText) {
+    render(`<section class="chapter-screen">${heading(i)}${body}<div class="instructions"><span>${helpText}</span><button id="little-help" class="help">Preciso de uma ajudinha</button></div></section>`);
+    click('back-map',map);
+    click('little-help',()=>{
+      const el=document.querySelector('.instructions');
+      el.innerHTML='<span>Você pode seguir para a surpresa e voltar ao desafio depois.</span><button id="accept-help" class="text-button">Descobrir meu presente</button>';
+      click('accept-help',()=>finish(i));
+    });
+  }
+  function finish(i) {
+    completed=Math.max(completed,i+1); save(); tone('win');
+    const c=chapters[i];
+    render(`<section class="reward"><div class="reward-visual">${Art.person(i===2?'lab':'casual')}<span class="reward-gift">${c.icon}</span></div><div class="reward-copy"><div class="eyebrow">CAPÍTULO ${i+1} DESCOBERTO</div><h2>${c.teaser}</h2><p>${c.message}</p>${scriptureCard(chapterVerses[i])}<div class="gift-unlock"><strong>Abra o presente nº ${i+1}</strong><p>${c.meaning}</p></div><button id="reward-next" class="button">${i===3?'Ler minha mensagem final':'Abri! Continuar a aventura'}</button></div></section>`, 'reward');
+    confetti(); announce(`Capítulo concluído! Abra o presente número ${i+1}.`);
+    click('reward-next',i===3?ending:map);
+  }
+  function drive(i) {
+    gameWrap(i,`<div class="stage"><div class="stage-header"><span class="pill">🔑 Chaves: <span id="keys">0</span> / 5</span><span class="pill" id="drive-status" aria-live="polite">Seu próximo caminho começa aqui</span></div><div class="drive-area"><div class="drive-side">${Art.person()}</div><div class="road" id="road"><div class="drive-player" id="player">${Art.car()}</div></div></div><div class="drive-controls"><button id="left" aria-label="Mudar uma faixa para a esquerda">◀</button><button id="right" aria-label="Mudar uma faixa para a direita">▶</button></div></div>`, 'Use os botões ou as setas do teclado. Pegue chaves e evite os cones.');
+    const road=document.getElementById('road'),player=document.getElementById('player');
+    let lane=1,keys=0,last=0,spawn=.3,objects=[],raf,active=true,spawnCount=0;
+    const lanes=[16.667,50,83.333];
+    function move(d){lane=Math.max(0,Math.min(2,lane+d));player.style.left=lanes[lane]+'%';}
+    click('left',()=>move(-1));click('right',()=>move(1));
+    const keydown=e=>{if(['ArrowLeft','ArrowRight','a','d','A','D'].includes(e.key)){e.preventDefault();move(['ArrowLeft','a','A'].includes(e.key)?-1:1);}};
+    window.addEventListener('keydown',keydown);
+    function frame(t){
+      if(!active)return;
+      if(document.hidden){last=t;raf=requestAnimationFrame(frame);return;}
+      const dt=last?Math.min((t-last)/1000,.06):0;last=t;spawn-=dt;
+      const height=road.clientHeight;
+      if(spawn<=0){
+        const cone=spawnCount%3===2;spawnCount++;
+        const el=document.createElement('div');el.className='road-item';el.textContent=cone?'🚧':'🔑';el.setAttribute('aria-hidden','true');
+        const itemLane=Math.floor(Math.random()*3);el.style.left=lanes[itemLane]+'%';road.append(el);
+        objects.push({el,lane:itemLane,y:-50,cone});spawn=1.1;
+      }
+      for(const o of objects){
+        o.y+=115*dt;o.el.style.top=o.y+'px';
+        if(!o.used && o.lane===lane && o.y+36>=height-97 && o.y<=height-29){
+          o.used=true;o.el.remove();
+          if(o.cone){
+            tone('oops');document.getElementById('drive-status').textContent='Tudo bem! Continue o caminho.';
+            player.classList.remove('hit');void player.offsetWidth;player.classList.add('hit');
+          }else{
+            keys++;tone();document.getElementById('keys').textContent=keys;
+            document.getElementById('drive-status').textContent=keys===5?'Chegamos!':'Boa! Mais um passo.';
+            announce(`${keys} de 5 chaves`);
+            if(keys>=5){finish(i);return;}
+          }
+        }
+        if(o.y>height+50){o.used=true;o.el.remove();}
+      }
+      objects=objects.filter(o=>!o.used);raf=requestAnimationFrame(frame);
+    }
+    raf=requestAnimationFrame(frame);
+    cleanup=()=>{active=false;cancelAnimationFrame(raf);window.removeEventListener('keydown',keydown);};
+  }
+  function memory(i) {
+    const symbols=['🌍','✈️','🧳','📷'];
+    const cards=symbols.flatMap((symbol,pair)=>[{symbol,pair},{symbol,pair}]);
+    for(let n=cards.length-1;n>0;n--){const j=Math.floor(Math.random()*(n+1));[cards[n],cards[j]]=[cards[j],cards[n]];}
+    gameWrap(i,`<div class="stage"><div class="stage-header"><span class="pill">🛂 Carimbos: <span id="pairs">0</span> / 4</span><span class="pill" id="memory-status" aria-live="polite">Encontre os pares</span></div><div class="memory-grid">${cards.map((_,n)=>`<button id="card-${n}" class="memory-card" aria-label="Cartão ${n+1}, virado para baixo">✦</button>`).join('')}</div></div>`, 'Toque em dois cartões para revelar os símbolos. Não há limite de tentativas.');
+    let first=null,locked=false,pairs=0,active=true,timer;
+    cards.forEach((c,n)=>click(`card-${n}`,()=>{
+      if(!active||locked||c.matched||first===n)return;
+      const el=document.getElementById(`card-${n}`);el.textContent=c.symbol;el.classList.add('open');el.setAttribute('aria-label',c.symbol);
+      if(first===null){first=n;return;}
+      if(cards[first].pair===c.pair){
+        c.matched=true;cards[first].matched=true;
+        el.classList.add('matched');document.getElementById(`card-${first}`).classList.add('matched');
+        el.disabled=true;document.getElementById(`card-${first}`).disabled=true;
+        first=null;pairs++;tone();document.getElementById('pairs').textContent=pairs;
+        document.getElementById('memory-status').textContent='Mais uma lembrança para a mala!';
+        if(pairs===4)timer=setTimeout(()=>finish(i),650);
+      }else{
+        locked=true;const previous=first;
+        document.getElementById('memory-status').textContent='Guarde os lugares e tente de novo.';
+        timer=setTimeout(()=>{
+          if(!active)return;
+          [previous,n].forEach(k=>{const e=document.getElementById(`card-${k}`);e.textContent='✦';e.classList.remove('open');e.setAttribute('aria-label',`Cartão ${k+1}, virado para baixo`);});
+          first=null;locked=false;
+        },850);
+      }
+    }));
+    cleanup=()=>{active=false;clearTimeout(timer);};
+  }
+  function lab(i) {
+    const ingredients=[['🥛','Leite'],['🍓','Morango'],['🍫','Cacau'],['🌾','Aveia']];
+    const sequences=[[0,2,1],[3,1,0,2],[2,0,3,1,2]];
+    gameWrap(i,`<div class="stage lab"><div class="stage-header"><span class="pill">🧪 Rodada: <span id="round">1</span> / 3</span><button class="text-button" id="repeat-sequence">Ver sequência de novo</button></div><div class="lab-workspace"><div class="lab-message" id="lab-message" aria-live="polite">Observe os ingredientes...</div><div class="recipe-slots" id="slots"></div><div class="ingredients">${ingredients.map(([emoji,name],n)=>`<button class="ingredient" id="ingredient-${n}" disabled><span>${emoji}</span>${name}</button>`).join('')}</div><div class="lab-bench"><span class="beaker">⚗️</span>${Art.person('lab')}<span class="beaker">🧪</span></div></div></div>`, 'Observe a ordem e repita. Se esquecer, você pode assistir de novo.');
+    let round=0,step=0,showing=true,active=true,timers=[],generation=0;
+    const schedule=(fn,delay)=>{const generationNow=generation;const timer=setTimeout(()=>{if(active&&generation===generationNow)fn();},delay);timers.push(timer);};
+    const disable=v=>ingredients.forEach((_,n)=>document.getElementById(`ingredient-${n}`).disabled=v);
+    function show(){
+      generation++;timers.forEach(clearTimeout);timers=[];showing=true;step=0;disable(true);
+      document.getElementById('round').textContent=round+1;
+      document.getElementById('lab-message').textContent='Observe a sequência...';
+      document.getElementById('slots').innerHTML=sequences[round].map(()=>'<span class="recipe-slot">·</span>').join('');
+      ingredients.forEach((_,n)=>document.getElementById(`ingredient-${n}`).classList.remove('active'));
+      sequences[round].forEach((n,s)=>{
+        schedule(()=>{document.getElementById(`ingredient-${n}`).classList.add('active');document.getElementById('lab-message').textContent=`${s+1}. ${ingredients[n][1]}`;tone();},600+s*1100);
+        schedule(()=>document.getElementById(`ingredient-${n}`).classList.remove('active'),1400+s*1100);
+      });
+      schedule(()=>{showing=false;disable(false);document.getElementById('lab-message').textContent='Sua vez! Qual era a ordem?';},650+sequences[round].length*1100);
+    }
+    ingredients.forEach((ing,n)=>click(`ingredient-${n}`,()=>{
+      if(showing||!active)return;
+      if(n!==sequences[round][step]){
+        tone('oops');showing=true;disable(true);document.getElementById('lab-message').textContent='Vamos observar mais uma vez?';schedule(show,1200);return;
+      }
+      tone();document.querySelectorAll('.recipe-slot')[step].textContent=ing[0];step++;
+      if(step===sequences[round].length){
+        showing=true;disable(true);document.getElementById('lab-message').textContent='Essa combinação deu certo!';
+        round++;if(round===3)schedule(()=>finish(i),900);else schedule(show,1200);
+      }
+    }));
+    click('repeat-sequence',()=>{if(round<3)show();});
+    cleanup=()=>{active=false;timers.forEach(clearTimeout);};show();
+  }
+  function prayer(i) {
+    const words=['Gratidão','Família','Estudos','Sonhos'];let count=0;
+    gameWrap(i,`<div class="stage garden"><div class="stage-header"><span class="pill">🌿 Um momento só seu</span><span class="pill"><span id="prayer-count">0</span> / 4 motivos</span></div><div class="prayer-content"><div class="prayer-art">${Art.prayer()}</div><div class="prayer-copy"><h3>O que você quer entregar a Deus?</h3><p>Toque em cada palavra para guardá-la na caixinha de oração.</p><div class="prayer-words">${words.map((w,n)=>`<button class="prayer-word" id="prayer-${n}" aria-pressed="false">${w}</button>`).join('')}</div><label class="sr-only" for="personal-prayer">Sua oração, se quiser escrever</label><textarea id="personal-prayer" maxlength="1500" placeholder="Se quiser, escreva uma oração aqui... (opcional)"></textarea><div class="privacy-note">Este texto fica só nesta tela e não é enviado.</div><button id="prayer-finish" class="button" disabled>Guardar este momento</button></div></div></div>`, 'Não precisa escrever nada para seguir. Seu tempo com Deus pode começar com uma conversa simples.');
+    words.forEach((w,n)=>click(`prayer-${n}`,()=>{
+      const el=document.getElementById(`prayer-${n}`);if(el.classList.contains('collected'))return;
+      el.classList.add('collected');el.setAttribute('aria-pressed','true');el.textContent='✓ '+w;count++;tone();
+      document.getElementById('prayer-count').textContent=count;
+      if(count===4){document.getElementById('prayer-finish').disabled=false;announce('Seus quatro motivos estão na caixinha. Você pode continuar.');}
+    }));
+    click('prayer-finish',()=>finish(i));
+  }
+  function ending() {
+    render(`<section class="final"><div class="eyebrow">QUATRO CAPÍTULOS. UMA HISTÓRIA QUE CONTINUA.</div><div class="final-art"><span>✦</span>${Art.person()}<span>✦</span></div><h2>Michelle, que floresça<br>o que Deus está cultivando<br>em você.</h2><p>Seu presente é uma forma de torcer pelos seus sonhos: o primeiro carro, as viagens, a profissão e uma vida cada vez mais próxima de Deus.</p><p>Que 2027 seja um ano de crescimento, bons encontros e coragem para dar os próximos passos. Que você encontre alegria no caminho e perceba o cuidado de Deus nos pequenos detalhes.</p><div class="keepsakes"><span>🚗 Novos caminhos</span><span>✈️ Novas histórias</span><span>🧪 Novas descobertas</span><span>🌿 Tempo com Deus</span></div>${scriptureCard(closingVerse,true)}<div class="signature">Com carinho, do seu amigo profético.<br>Deus abençoe seus próximos capítulos!</div><button id="ending-map" class="text-button" style="margin-top:23px">Revisitar minha aventura</button></section>`, 'ending');
+    click('ending-map',map);confetti();
+  }
+  click('brand',()=>{if(lastScreen==='home')notice('Sua aventura começa aqui, Michelle.');else home();});
+  click('sound',()=>{
+    soundOn=!soundOn;const el=document.getElementById('sound');el.setAttribute('aria-pressed',String(soundOn));el.setAttribute('aria-label',soundOn?'Desativar efeitos sonoros':'Ativar efeitos sonoros');
+    el.querySelector('.sound-label').textContent=soundOn?'som ligado':'som desligado';if(soundOn)tone();
+  });
+  home();
+})();
+
+});</script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" id="brand" aria-label="Ir para o início"><span class="brand-star">✦</span><span>PRÓXIMOS<br>CAPÍTULOS</span></button>
+      <div class="chapter-count" id="chapter-count">UMA AVENTURA PARA MICHELLE</div>
+      <button class="icon-button" id="sound" aria-label="Ativar efeitos sonoros" aria-pressed="false">♪<span class="sound-label">som desligado</span></button>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <footer><span>Feito com carinho para você.</span><span>AMIGO PROFÉTICO · 2027 <span class="little-star">✦</span></span></footer>
+  </div>
+  <div id="announcer" class="sr-only" aria-live="polite"></div>
+</body>
+</html>
