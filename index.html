@@ -18,6 +18,8 @@
 @keyframes bob{50%{transform:translateY(-7px)}}@keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}@keyframes fall{to{transform:translate(var(--drift),105vh) rotate(700deg);opacity:.3}}@keyframes roadmove{to{transform:translateY(70px)}}@keyframes shake{25%,75%{margin-left:-6px}50%{margin-left:6px}}
 @media(min-width:1600px){.app-shell{padding:0 70px}}@media(max-width:900px){.home{gap:0;min-height:550px}.home h1{font-size:4rem}.chapter-count{display:none}.map-layout{grid-template-columns:.65fr 1.35fr;gap:20px}.map-node{min-width:160px;padding:10px}.node-copy{font-size:12px}.map-node .node-icon{width:32px;height:32px;font-size:21px}.map-copy h2{font-size:2.7rem}.drive-side{display:none}}
 @media(max-width:620px){.app-shell{padding:0 21px}.topbar{height:76px}.brand{font-size:11px}.brand-star{font-size:31px}.icon-button{padding:8px 11px}.sound-label{display:none}.home{display:flex;flex-direction:column;padding:24px 0;align-items:stretch;gap:18px;min-height:0}.home-copy{order:2}.hero-art{order:1;height:255px;aspect-ratio:auto}.art-label{font-size:14px;left:10%;bottom:5%;padding:8px 12px}.home h1{font-size:3.25rem;line-height:1.02}.hero-name{font-size:1.45rem;margin-bottom:7px}.home .eyebrow{margin-bottom:12px}.home .intro{margin:15px 0 20px;font-size:16px}.home .button{width:100%}.start-hint{text-align:center}.map-layout{display:flex;flex-direction:column;align-items:stretch;padding:25px 0}.map-copy h2{font-size:2.35rem}.map-copy p{font-size:14px;margin-top:12px;max-width:100%}.progress-dots{margin:16px 0 0}.map-board{aspect-ratio:.87}.map-node{min-width:155px;padding:10px;gap:7px}.map-node .node-icon{width:30px;height:32px}.node-copy small{font-size:10px}.map-michelle{width:75px;height:115px;left:39%;top:39%}.map-note{margin-top:0}.game-heading{margin-bottom:15px;align-items:end;gap:8px}.game-heading h2{font-size:26px}.game-heading .eyebrow{font-size:10px}.game-heading .text-button{font-size:12px;white-space:nowrap}.chapter-screen{padding:22px 0}.game-intro{display:flex;flex-direction:column;gap:10px;padding:20px 23px 27px;text-align:center;min-height:0}.intro-character{height:170px;order:-1}.game-intro h3{font-size:29px}.game-intro p{font-size:14px;margin-bottom:18px}.game-intro .button{width:100%}.stage{border-radius:19px;min-height:0}.stage-header{padding:14px 14px;gap:7px}.pill{font-size:12px;padding:8px 10px}.instructions{font-size:12px;align-items:start;gap:8px}.instructions .help{font-size:11px;max-width:125px;flex-shrink:0}.drive-area{height:320px}.drive-controls{padding:11px}.memory-grid{gap:9px;padding:0 12px;margin-top:9px}.memory-card{font-size:29px;aspect-ratio:.8}.memory-card.open,.memory-card.matched{font-size:28px}.lab-workspace{padding:0 12px 20px}.lab-message{font-size:23px;min-height:60px}.ingredients{gap:7px}.ingredient{font-size:11px;padding:13px 2px}.ingredient span{font-size:29px}.lab-bench{height:65px}.lab-bench svg{height:90px}.prayer-content{display:flex;flex-direction:column;gap:3px;padding:0 20px 24px}.prayer-art{height:130px}.prayer-art svg{height:130px;width:150px}.prayer-copy h3{font-size:28px}.prayer-copy p{font-size:14px}.prayer-words{gap:7px;margin:15px 0}.prayer-word{padding:9px 12px;font-size:13px}.reward{display:flex;flex-direction:column;padding:25px 0;gap:23px}.reward-visual{width:235px;align-self:center}.reward-gift{font-size:65px}.reward-copy h2{font-size:2.5rem}.reward-copy>p{font-size:15px}.reward-copy .eyebrow{margin-bottom:5px}.gift-unlock{margin:20px 0}.gift-unlock strong{font-size:23px}.reward-copy>.button{width:100%}.final{padding:20px 0 30px}.final .eyebrow{font-size:10px;margin-bottom:14px}.final-art{height:155px;gap:9px}.final-art>span{font-size:30px}.final>p{font-size:15px}.keepsakes{gap:7px}.keepsakes span{font-size:12px;padding:8px 10px}footer{font-size:10px;min-height:65px;gap:12px}footer>span:last-child{font-size:9px}.little-star{margin-left:4px;font-size:16px}.reward-copy h2{overflow-wrap:break-word}}
+.road::before,.road::after{animation-duration:var(--road-speed,.8s)}.drive-progress-track{height:5px;background:#cad9c8}.drive-progress{height:100%;width:0;background:#d5a846}.drive-feedback{min-height:43px;padding:10px 17px;background:#e4ecdc;text-align:center;font-size:14px;line-height:1.4;color:#4d6653}.drive-immune{opacity:.5}.drive-result{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:#e7efe2eb;backdrop-filter:blur(4px);gap:14px}.drive-result>span{font-size:37px}.drive-result h3{font-size:32px}.drive-result p{font-size:15px;max-width:300px}.drive-result .button{min-height:46px}.packing-stage{background:#e1edf0}.packing-no-rush{font-size:13px;color:var(--muted)}.packing-selection{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 24px 19px}.packing-preview{display:flex;align-items:center;gap:12px;min-height:42px;font-size:14px}.packing-preview strong{font-weight:600;display:block}.packing-preview small{display:block;color:var(--muted);font-size:12px;margin-top:4px}.packing-mini{display:grid;gap:2px}.packing-mini i{width:9px;height:9px;border:1px solid #6d8a7f66;border-radius:2px}.packing-actions{display:flex;gap:8px;flex-shrink:0}.packing-actions button{border:1px solid #a1bcb9;background:#f7faf3;border-radius:10px;min-height:42px;padding:8px 14px;font-size:14px}.packing-actions button:disabled{opacity:.45}.packing-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:35px;max-width:800px;margin:auto;padding:8px 28px 30px}.packing-suitcase{width:100%;max-width:330px;margin:auto;position:relative;border:8px solid #477e73;padding:9px;border-radius:23px;background:#d5d9bf;box-shadow:0 6px 0 #244f4726}.packing-suitcase::before{content:'';position:absolute;left:35%;right:35%;height:14px;top:-23px;border:6px solid #477e73;border-bottom:0;border-radius:10px 10px 0 0}.packing-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;aspect-ratio:1}.packing-cell{min-width:0;min-height:0;aspect-ratio:1;border:1px solid #c9d0bb;border-radius:4px;background:#f8f8e8;display:grid;place-items:center;padding:0;font-size:26px;transition:background .15s,box-shadow .15s;position:relative}.packing-cell>span{color:#b8c4b1;font-size:21px}.packing-cell.filled{background:var(--piece-color);border-color:#65877b66}.packing-cell.filled>span{visibility:hidden}.packing-hint-cell{box-shadow:inset 0 0 0 3px #c38c34;background:#f4df9e}.packing-cell.packing-hint-cell.filled{box-shadow:inset 0 0 0 3px #c38c34}.packing-pieces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.packing-piece{min-height:57px;min-width:0;display:flex;align-items:center;gap:7px;border:1px solid #afc3bb;border-radius:11px;background:#f8faf1;padding:9px 8px;text-align:left;font-size:14px;font-weight:500}.packing-piece-icon{font-size:24px;flex-shrink:0}.packing-piece>span:last-child{min-width:0;overflow-wrap:anywhere}.packing-piece.selected{background:var(--piece-color);border-color:#477e73;box-shadow:0 0 0 2px #477e7360}.packing-piece.placed{opacity:.65}.packing-piece small{display:block;margin-top:3px;color:#47765d;font-size:11px}.packing-feedback{min-height:60px;padding:14px 23px;border-top:1px solid #bccdc2;background:#ecf1e6;text-align:center;color:#4f6e5a;font-size:14px;line-height:1.55}.suitcase-lid{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;background:#477e73;border-radius:14px;color:#fcf4d7;transform:scaleX(0);transform-origin:left;transition:transform .6s ease-in-out;pointer-events:none}.suitcase-lid span{font-size:43px}.suitcase-lid strong{font-family:var(--serif);font-size:31px;font-weight:500;text-align:center;line-height:1.15}.packed .suitcase-lid{transform:scaleX(1)}
+@media(max-width:620px){.drive-feedback{font-size:13px;min-height:49px}.drive-result h3{font-size:28px}.packing-no-rush{font-size:11px;max-width:100px;text-align:right}.packing-selection{padding:0 12px 18px;gap:10px;flex-wrap:wrap}.packing-preview{gap:8px;font-size:13px;flex:1 1 120px}.packing-actions{gap:6px}.packing-actions button{padding:8px 10px;font-size:12px}.packing-layout{grid-template-columns:1fr;gap:18px;padding:7px 12px 18px}.packing-suitcase{max-width:246px;border-width:7px;padding:7px;border-radius:19px}.packing-suitcase::before{top:-21px;border-width:5px;height:14px}.packing-cell{font-size:23px}.packing-pieces{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.packing-piece{flex-direction:column;text-align:center;justify-content:center;gap:4px;padding:7px 3px;min-height:61px;font-size:12px;line-height:1.2}.packing-piece-icon{font-size:23px}.packing-piece small{font-size:10px}.packing-feedback{font-size:13px;padding:11px 13px;min-height:62px}.suitcase-lid strong{font-size:27px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.confetti{display:none}}
 </style>
   <script>/* Original vector artwork. Michelle: straight dark blonde hair to mid-back, glasses. */
@@ -88,8 +90,8 @@ window.Art = (() => {
   let audioContext;
   let lastScreen = 'home';
   const chapters = [
-    { title:'Novos caminhos', icon:'🚗', tag:'CORAGEM PARA COMEÇAR', teaser:'Um sonho pode começar com uma pequena chave.', intro:'A estrada é sua.', instruction:'Mude de faixa, pegue 5 chaves e desvie dos cones. Aqui, cada tentativa é um novo começo.', game:'drive', gift:'Chaveiro de carrinho', message:'Que o sonho do seu primeiro carro ganhe forma, um passo de cada vez. Que venham independência, responsabilidade e muitos caminhos bonitos para percorrer.', meaning:'Uma pequena chave para lembrar de um grande sonho.' },
-    { title:'Mundo afora', icon:'✈️', tag:'CURIOSIDADE PARA DESCOBRIR', teaser:'Há lugares e experiências esperando para virar memória.', intro:'Uma mala cheia de sonhos.', instruction:'Encontre os quatro pares de símbolos de viagem. Toque em dois cartões por vez e guarde cada descoberta.', game:'memory', gift:'Passaporte dos sonhos', message:'Que você tenha oportunidades de conhecer novos lugares, viver boas experiências e guardar histórias que mereçam ser contadas. Seu mundo pode ficar cada vez maior.', meaning:'Preencha seu passaporte com os lugares que você sonha conhecer.' },
+    { title:'Novos caminhos', icon:'🚗', tag:'CORAGEM PARA COMEÇAR', teaser:'Um sonho pode começar com uma pequena chave.', intro:'A estrada é sua.', instruction:'Complete um percurso de 600 metros desviando dos obstáculos. A velocidade aumenta pelo caminho e você tem três chances. A chave do seu próximo capítulo espera na chegada!', game:'drive', gift:'Chaveiro de carrinho', message:'Que o sonho do seu primeiro carro ganhe forma, um passo de cada vez. Que venham independência, responsabilidade e muitos caminhos bonitos para percorrer.', meaning:'Uma pequena chave para lembrar de um grande sonho.' },
+    { title:'Mundo afora', icon:'✈️', tag:'CURIOSIDADE PARA DESCOBRIR', teaser:'Há lugares e experiências esperando para virar memória.', intro:'Uma mala cheia de sonhos.', instruction:'Encaixe os sete itens na mala antes de embarcar. Escolha uma peça, gire se precisar e toque no espaço onde quer colocá-la. Para retirar um item, toque nele dentro da mala.', game:'packing', gift:'Passaporte dos sonhos', message:'Que você tenha oportunidades de conhecer novos lugares, viver boas experiências e guardar histórias que mereçam ser contadas. Seu mundo pode ficar cada vez maior.', meaning:'Preencha seu passaporte com os lugares que você sonha conhecer.' },
     { title:'Ideias que alimentam', icon:'🧪', tag:'DEDICAÇÃO PARA CRESCER', teaser:'Seu conhecimento pode se transformar em algo muito bom.', intro:'Uma pitada de atenção.', instruction:'Observe a ordem dos ingredientes e repita a sequência. São três rodadas para exercitar sua memória de futura engenheira de alimentos.', game:'lab', gift:'Chocolate com mini jaleco', message:'Que a Engenharia de Alimentos te traga descobertas, aprendizado e oportunidades. Que você encontre seu caminho na profissão e veja valor em cada etapa da sua formação.', meaning:'Um lembrete doce de tudo o que você está construindo.' },
     { title:'Um tempo com Deus', icon:'🌿', tag:'PRESENÇA PARA FLORESCER', teaser:'Entre tantos planos, também existe um lugar para descansar.', intro:'Guarde o que importa.', instruction:'Mova a Michelle com sua caixinha para pegar os bilhetinhos de oração que caem pelo jardim. Guarde dois de cada motivo e desvie das nuvens de distração!', game:'prayer', gift:'Caixinha de oração e plaquinha', message:'Que, em meio aos estudos, planos e conquistas, você encontre tempo para estar com Deus. Que esse cantinho te lembre de conversar com Ele, agradecer e entregar seus sonhos.', meaning:'Separe um cantinho para a caixinha e a plaquinha “Meu momento com Deus”.' }
   ];
@@ -166,7 +168,7 @@ window.Art = (() => {
   function intro(i) {
     const c=chapters[i];
     render(`<section class="chapter-screen">${heading(i)}<div class="stage ${i===2?'lab':i===3?'garden':''}"><div class="game-intro"><div><span class="gift-preview">${c.icon} ${c.tag.toLowerCase()}</span><h3>${c.intro}</h3><p>${c.instruction}</p><button id="play" class="button">Vamos lá!</button></div><div class="intro-character">${i===3?Art.prayer():Art.person(i===2?'lab':'casual')}</div></div></div></section>`);
-    click('back-map',map); click('play',()=>({drive,memory,lab,prayer}[c.game])(i));
+    click('back-map',map); click('play',()=>({drive,packing,lab,prayer}[c.game])(i));
   }
   function gameWrap(i,body,helpText) {
     render(`<section class="chapter-screen">${heading(i)}${body}<div class="instructions"><span>${helpText}</span><button id="little-help" class="help">Preciso de uma ajudinha</button></div></section>`);
@@ -180,79 +182,127 @@ window.Art = (() => {
   function finish(i) {
     completed=Math.max(completed,i+1); save(); tone('win');
     const c=chapters[i];
-    render(`<section class="reward"><div class="reward-visual">${Art.person(i===2?'lab':'casual')}<span class="reward-gift">${c.icon}</span></div><div class="reward-copy"><div class="eyebrow">CAPÍTULO ${i+1} DESCOBERTO</div><h2>${c.teaser}</h2><p>${c.message}</p>${scriptureCard(chapterVerses[i])}<div class="gift-unlock"><strong>Abra o presente nº ${i+1}</strong><p>${c.meaning}</p></div><button id="reward-next" class="button">${i===3?'Ler minha mensagem final':'Abri! Continuar a aventura'}</button></div></section>`, 'reward');
+    render(`<section class="reward"><div class="reward-visual">${Art.person(i===2?'lab':'casual')}<span class="reward-gift">${i===0?'🔑':c.icon}</span></div><div class="reward-copy"><div class="eyebrow">CAPÍTULO ${i+1} DESCOBERTO</div><h2>${c.teaser}</h2><p>${c.message}</p>${scriptureCard(chapterVerses[i])}<div class="gift-unlock"><strong>Abra o presente nº ${i+1}</strong><p>${c.meaning}</p></div><button id="reward-next" class="button">${i===3?'Ler minha mensagem final':'Abri! Continuar a aventura'}</button></div></section>`, 'reward');
     confetti(); announce(`Capítulo concluído! Abra o presente número ${i+1}.`);
     click('reward-next',i===3?ending:map);
   }
   function drive(i) {
-    gameWrap(i,`<div class="stage"><div class="stage-header"><span class="pill">🔑 Chaves: <span id="keys">0</span> / 5</span><span class="pill" id="drive-status" aria-live="polite">Seu próximo caminho começa aqui</span></div><div class="drive-area"><div class="drive-side">${Art.person()}</div><div class="road" id="road"><div class="drive-player" id="player">${Art.car()}</div></div></div><div class="drive-controls"><button id="left" aria-label="Mudar uma faixa para a esquerda">◀</button><button id="right" aria-label="Mudar uma faixa para a direita">▶</button></div></div>`, 'Use os botões ou as setas do teclado. Pegue chaves e evite os cones.');
+    gameWrap(i,`<div class="stage"><div class="stage-header"><span class="pill">🚗 Percurso: <span id="drive-distance">0</span> / 600 m</span><span class="pill" id="drive-lives" aria-label="3 chances">♥ ♥ ♥</span></div><div class="drive-progress-track"><div id="drive-progress" class="drive-progress" role="progressbar" aria-label="Percurso concluído" aria-valuemin="0" aria-valuemax="600" aria-valuenow="0"></div></div><div class="drive-area" id="drive-area"><div class="drive-side">${Art.person()}</div><div class="road" id="road"><div class="drive-player" id="player">${Art.car()}</div></div></div><div class="drive-feedback" id="drive-status" role="status">Desvie dos obstáculos. A chave espera na chegada!</div><div class="drive-controls"><button id="left" aria-label="Mudar uma faixa para a esquerda">◀</button><button id="right" aria-label="Mudar uma faixa para a direita">▶</button></div></div>`, 'Use os botões ou as setas do teclado. Complete o percurso com pelo menos uma chance.');
     const road=document.getElementById('road'),player=document.getElementById('player');
-    let lane=1,keys=0,last=0,spawn=.3,objects=[],raf,active=true,spawnCount=0;
+    let lane=1,distance=0,lives=3,last=0,spawn=.7,objects=[],raf,active=true,ended=false,immune=0,finishTimer;
     const lanes=[16.667,50,83.333];
-    function move(d){lane=Math.max(0,Math.min(2,lane+d));player.style.left=lanes[lane]+'%';}
+    function move(d){if(ended)return;lane=Math.max(0,Math.min(2,lane+d));player.style.left=lanes[lane]+'%';}
     click('left',()=>move(-1));click('right',()=>move(1));
     const keydown=e=>{if(['ArrowLeft','ArrowRight','a','d','A','D'].includes(e.key)){e.preventDefault();move(['ArrowLeft','a','A'].includes(e.key)?-1:1);}};
     window.addEventListener('keydown',keydown);
     function frame(t){
-      if(!active)return;
+      if(!active||ended)return;
       if(document.hidden){last=t;raf=requestAnimationFrame(frame);return;}
-      const dt=last?Math.min((t-last)/1000,.06):0;last=t;spawn-=dt;
-      const height=road.clientHeight;
+      const dt=last?Math.min((t-last)/1000,.06):0;last=t;spawn-=dt;immune=Math.max(0,immune-dt);
+      player.classList[immune>0?'add':'remove']('drive-immune');
+      distance=Math.min(600,distance+dt*20);
+      document.getElementById('drive-distance').textContent=Math.floor(distance);
+      const progress=document.getElementById('drive-progress');progress.style.width=distance/6+'%';progress.setAttribute('aria-valuenow',String(Math.floor(distance)));
+      const height=road.clientHeight,speed=155+distance/600*65;
+      road.style.setProperty('--road-speed',(1.05-distance/600*.4)+'s');
       if(spawn<=0){
-        const cone=spawnCount%3===2;spawnCount++;
-        const el=document.createElement('div');el.className='road-item';el.textContent=cone?'🚧':'🔑';el.setAttribute('aria-hidden','true');
-        const itemLane=Math.floor(Math.random()*3);el.style.left=lanes[itemLane]+'%';road.append(el);
-        objects.push({el,lane:itemLane,y:-50,cone});spawn=1.1;
+        const blocked=[Math.floor(Math.random()*3)];
+        if(distance>200&&Math.random()<.45)blocked.push((blocked[0]+1+Math.floor(Math.random()*2))%3);
+        for(const itemLane of blocked){
+          const el=document.createElement('div');el.className='road-item';el.textContent='🚧';el.setAttribute('aria-hidden','true');el.setAttribute('data-road-obstacle','true');el.setAttribute('data-lane',String(itemLane));el.style.left=lanes[itemLane]+'%';road.append(el);
+          objects.push({el,lane:itemLane,y:-50});
+        }
+        spawn=1.4-distance/600*.3;
       }
       for(const o of objects){
-        o.y+=115*dt;o.el.style.top=o.y+'px';
-        if(!o.used && o.lane===lane && o.y+36>=height-97 && o.y<=height-29){
+        o.y+=speed*dt;o.el.style.top=o.y+'px';
+        if(!immune&&!o.used&&o.lane===lane&&o.y+36>=height-97&&o.y<=height-29){
           o.used=true;o.el.remove();
-          if(o.cone){
-            tone('oops');document.getElementById('drive-status').textContent='Tudo bem! Continue o caminho.';
-            player.classList.remove('hit');void player.offsetWidth;player.classList.add('hit');
-          }else{
-            keys++;tone();document.getElementById('keys').textContent=keys;
-            document.getElementById('drive-status').textContent=keys===5?'Chegamos!':'Boa! Mais um passo.';
-            announce(`${keys} de 5 chaves`);
-            if(keys>=5){finish(i);return;}
+          lives--;immune=1.2;tone('oops');
+          document.getElementById('drive-lives').textContent=Array(3).fill('♡').map((v,n)=>n<lives?'♥':v).join(' ');
+          document.getElementById('drive-lives').setAttribute('aria-label',`${lives} chances`);
+          document.getElementById('drive-status').textContent=lives===1?'Última chance. Atenção às faixas!':`${lives} chances. Respire e continue o caminho.`;
+          player.classList.remove('hit');void player.offsetWidth;player.classList.add('hit');
+          announce(`${lives} chances restantes.`);
+          if(lives===0){
+            ended=true;const overlay=document.createElement('div');overlay.className='drive-result';overlay.innerHTML='<span>🚗</span><h3>Mais uma volta?</h3><p>Olhe a faixa livre e tente chegar ao final do percurso.</p><button id="drive-retry" class="button">Tentar de novo</button>';document.getElementById('drive-area').append(overlay);click('drive-retry',()=>drive(i));return;
           }
         }
         if(o.y>height+50){o.used=true;o.el.remove();}
       }
-      objects=objects.filter(o=>!o.used);raf=requestAnimationFrame(frame);
+      objects=objects.filter(o=>!o.used);
+      if(distance>=600){ended=true;document.getElementById('drive-status').textContent='Você chegou! A chave do próximo capítulo é sua. 🔑';finishTimer=setTimeout(()=>{if(active)finish(i);},800);return;}
+      raf=requestAnimationFrame(frame);
     }
     raf=requestAnimationFrame(frame);
-    cleanup=()=>{active=false;cancelAnimationFrame(raf);window.removeEventListener('keydown',keydown);};
+    cleanup=()=>{active=false;cancelAnimationFrame(raf);clearTimeout(finishTimer);window.removeEventListener('keydown',keydown);};
   }
-  function memory(i) {
-    const symbols=['🌍','✈️','🧳','📷'];
-    const cards=symbols.flatMap((symbol,pair)=>[{symbol,pair},{symbol,pair}]);
-    for(let n=cards.length-1;n>0;n--){const j=Math.floor(Math.random()*(n+1));[cards[n],cards[j]]=[cards[j],cards[n]];}
-    gameWrap(i,`<div class="stage"><div class="stage-header"><span class="pill">🛂 Carimbos: <span id="pairs">0</span> / 4</span><span class="pill" id="memory-status" aria-live="polite">Encontre os pares</span></div><div class="memory-grid">${cards.map((_,n)=>`<button id="card-${n}" class="memory-card" aria-label="Cartão ${n+1}, virado para baixo">✦</button>`).join('')}</div></div>`, 'Toque em dois cartões para revelar os símbolos. Não há limite de tentativas.');
-    let first=null,locked=false,pairs=0,active=true,timer;
-    cards.forEach((c,n)=>click(`card-${n}`,()=>{
-      if(!active||locked||c.matched||first===n)return;
-      const el=document.getElementById(`card-${n}`);el.textContent=c.symbol;el.classList.add('open');el.setAttribute('aria-label',c.symbol);
-      if(first===null){first=n;return;}
-      if(cards[first].pair===c.pair){
-        c.matched=true;cards[first].matched=true;
-        el.classList.add('matched');document.getElementById(`card-${first}`).classList.add('matched');
-        el.disabled=true;document.getElementById(`card-${first}`).disabled=true;
-        first=null;pairs++;tone();document.getElementById('pairs').textContent=pairs;
-        document.getElementById('memory-status').textContent='Mais uma lembrança para a mala!';
-        if(pairs===4)timer=setTimeout(()=>finish(i),650);
-      }else{
-        locked=true;const previous=first;
-        document.getElementById('memory-status').textContent='Guarde os lugares e tente de novo.';
-        timer=setTimeout(()=>{
-          if(!active)return;
-          [previous,n].forEach(k=>{const e=document.getElementById(`card-${k}`);e.textContent='✦';e.classList.remove('open');e.setAttribute('aria-label',`Cartão ${k+1}, virado para baixo`);});
-          first=null;locked=false;
-        },850);
+  function packing(i) {
+    const pieces=[
+      {name:'Roupas',icon:'👕',color:'#b9d5bf',shape:[[0,0],[1,0],[2,0],[0,1],[1,1],[2,1]],hint:[0,0,0]},
+      {name:'Sapatos',icon:'👟',color:'#e8ca91',shape:[[0,0],[1,0],[0,1],[1,1]],hint:[3,0,0]},
+      {name:'Câmera',icon:'📷',color:'#c8b5df',shape:[[0,0],[1,0],[0,1],[1,1]],hint:[0,2,0]},
+      {name:'Nécessaire',icon:'🧴',color:'#e7bdb0',shape:[[0,0],[0,1],[0,2]],hint:[4,2,0]},
+      {name:'Carregador',icon:'🔌',color:'#aacfdc',shape:[[0,0],[0,1],[1,1]],hint:[2,2,1]},
+      {name:'Passaporte',icon:'📘',color:'#d4c99b',shape:[[0,0],[0,1]],hint:[3,3,0]},
+      {name:'Óculos',icon:'🕶️',color:'#b8d1a3',shape:[[0,0],[1,0],[2,0]],hint:[0,4,0]}
+    ];
+    gameWrap(i,`<div class="stage packing-stage"><div class="stage-header"><span class="pill">🧳 Na mala: <span id="packing-count">0</span> / 7 itens</span><span class="packing-no-rush">Seu embarque pode esperar.</span></div><div class="packing-selection"><div id="packing-preview" class="packing-preview"></div><div class="packing-actions"><button id="packing-rotate">Girar peça</button><button id="packing-hint">Uma dica</button></div></div><div class="packing-layout"><div class="packing-suitcase" id="packing-suitcase"><div class="packing-grid" id="packing-grid" role="group" aria-label="Mala com cinco linhas e cinco colunas"></div><div class="suitcase-lid" aria-hidden="true"><span>✈️</span><strong>Boa viagem,<br>Michelle!</strong></div></div><div class="packing-pieces" id="packing-pieces" role="group" aria-label="Itens para colocar na mala"></div></div><div class="packing-feedback" id="packing-feedback" role="status">Escolha um item, gire se precisar e toque onde quer encaixar.</div></div>`, 'Toque em um item dentro da mala para retirá-lo. A dica mostra uma posição possível para a peça escolhida.');
+    const placed=pieces.map(()=>null),rotations=[1,0,0,1,0,1,1];
+    let selected=0,hint=false,active=true,won=false,winningTimer;
+    const feedback=document.getElementById('packing-feedback');
+    function shapeFor(n,rotation=rotations[n]){
+      let cells=pieces[n].shape.map(cell=>[...cell]);
+      for(let turn=0;turn<rotation;turn++){
+        cells=cells.map(([x,y])=>[-y,x]);
+        const minX=Math.min(...cells.map(c=>c[0])),minY=Math.min(...cells.map(c=>c[1]));
+        cells=cells.map(([x,y])=>[x-minX,y-minY]);
       }
-    }));
-    cleanup=()=>{active=false;clearTimeout(timer);};
+      return cells;
+    }
+    function project(cells,x,y){
+      if(cells.some(([dx,dy])=>x+dx<0||x+dx>=5||y+dy<0||y+dy>=5))return null;
+      return cells.map(([dx,dy])=>(y+dy)*5+x+dx);
+    }
+    function draw(){
+      if(!active)return;
+      const grid=Array(25).fill(-1);placed.forEach((item,n)=>item?.cells.forEach(k=>grid[k]=n));
+      const hintCells=hint&&selected!==null?project(shapeFor(selected),pieces[selected].hint[0],pieces[selected].hint[1]):[];
+      document.getElementById('packing-grid').innerHTML=grid.map((n,k)=>{
+        const first=n>=0&&placed[n].cells[0]===k;
+        return `<button id="packing-cell-${k}" class="packing-cell${n>=0?' filled':''}${hintCells?.includes(k)?' packing-hint-cell':''}" style="${n>=0?'--piece-color:'+pieces[n].color:''}" aria-label="${n>=0?pieces[n].name+', toque para retirar':'Espaço livre'}, linha ${Math.floor(k/5)+1}, coluna ${k%5+1}" ${won?'disabled':''}>${first?pieces[n].icon:'<span aria-hidden="true">·</span>'}</button>`;
+      }).join('');
+      document.getElementById('packing-pieces').innerHTML=pieces.map((piece,n)=>`<button id="packing-piece-${n}" class="packing-piece${selected===n?' selected':''}${placed[n]?' placed':''}" style="--piece-color:${piece.color}" aria-pressed="${selected===n}" aria-label="${piece.name}${placed[n]?', na mala; toque para retirar':', escolher peça'}" ${won?'disabled':''}><span class="packing-piece-icon">${piece.icon}</span><span>${piece.name}${placed[n]?'<small>✓ na mala</small>':''}</span></button>`).join('');
+      document.getElementById('packing-count').textContent=placed.filter(Boolean).length;
+      document.getElementById('packing-rotate').disabled=selected===null||won;
+      document.getElementById('packing-hint').disabled=selected===null||won;
+      if(selected===null){document.getElementById('packing-preview').innerHTML='<span>Escolha o próximo item.</span>';}
+      else{
+        const shape=shapeFor(selected),width=Math.max(...shape.map(c=>c[0]))+1,height=Math.max(...shape.map(c=>c[1]))+1;
+        document.getElementById('packing-preview').innerHTML=`<span class="packing-mini" aria-hidden="true" style="grid-template-columns:repeat(${width},9px)">${Array.from({length:width*height},(_,k)=>`<i style="${shape.some(([x,y])=>y*width+x===k)?'background:'+pieces[selected].color:'visibility:hidden'}"></i>`).join('')}</span><span><strong>${pieces[selected].name}</strong><small>${width} × ${height} espaços</small></span>`;
+      }
+      pieces.forEach((piece,n)=>click('packing-piece-'+n,()=>{
+        if(won)return;
+        if(placed[n]){placed[n]=null;feedback.textContent=piece.name+' voltou para fora da mala. Tente outro encaixe.';}
+        else feedback.textContent='Escolha o canto da mala onde quer encaixar '+piece.name.toLowerCase()+'.';
+        selected=n;hint=false;draw();
+      }));
+      grid.forEach((n,k)=>click('packing-cell-'+k,()=>{
+        if(won)return;
+        if(n>=0){placed[n]=null;selected=n;hint=false;feedback.textContent=pieces[n].name+' retirado. Você pode girar e colocar em outro espaço.';draw();return;}
+        if(selected===null){feedback.textContent='Primeiro escolha um item ao lado da mala.';return;}
+        const cells=project(shapeFor(selected),k%5,Math.floor(k/5));
+        if(!cells||cells.some(index=>grid[index]!==-1)){tone('oops');feedback.textContent='Não coube aqui. Gire a peça ou experimente outro espaço.';return;}
+        const name=pieces[selected].name;placed[selected]={cells};selected=null;hint=false;tone();
+        feedback.textContent=name+' encaixado! Escolha o próximo item.';
+        const count=placed.filter(Boolean).length;announce(`${count} de 7 itens na mala.`);
+        if(count===7){won=true;feedback.textContent='Tudo pronto! Feche a mala: sua próxima viagem começa aqui.';document.getElementById('packing-suitcase').classList.add('packed');winningTimer=setTimeout(()=>{if(active)finish(i);},1000);}
+        draw();
+      }));
+    }
+    click('packing-rotate',()=>{if(selected===null||won)return;rotations[selected]=(rotations[selected]+1)%4;hint=false;draw();feedback.textContent='Peça girada. Agora tente um encaixe na mala.';});
+    click('packing-hint',()=>{if(selected===null||won)return;rotations[selected]=pieces[selected].hint[2];hint=true;draw();feedback.textContent='Um encaixe possível está marcado. Se houver algo ali, toque para retirar antes de colocar a peça.';});
+    cleanup=()=>{active=false;clearTimeout(winningTimer);};draw();
   }
   function lab(i) {
     const ingredients=[['🥛','Leite'],['🍓','Morango'],['🍫','Cacau'],['🌾','Aveia']];
